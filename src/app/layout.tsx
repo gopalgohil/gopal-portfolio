@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gopal-gohil.vercel.app";
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "https://gopalgohil-dev.vercel.app");
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -23,7 +27,7 @@ export const metadata: Metadata = {
     "Next.js Developer Vadodara",
     "React Native Developer Vadodara",
   ],
-  authors: [{ name: "Gopal Gohil", url: "https://github.com/Gopal-Gohil" }],
+  authors: [{ name: "Gopal Gohil", url: "https://github.com/gopalgohil" }],
   creator: "Gopal Gohil",
   alternates: {
     canonical: "/",
@@ -32,7 +36,7 @@ export const metadata: Metadata = {
     type: "profile",
     firstName: "Gopal",
     lastName: "Gohil",
-    username: "Gopal-Gohil",
+    username: "gopalgohil",
     title: "Gopal Gohil — Full-Stack Web & Mobile Developer",
     description:
       "Portfolio of Gopal Gohil (Gopal Umeshbhai Gohil) from Vadodara, India — MCA at Sigma University & Full-Stack Developer Intern at Digiflux Technologies Pvt. Ltd.",
@@ -105,7 +109,7 @@ const personJsonLd = {
     "Tailwind CSS",
   ],
   sameAs: [
-    "https://github.com/Gopal-Gohil",
+    "https://github.com/gopalgohil",
     "https://www.linkedin.com/in/gopal-gohil",
     "https://www.instagram.com/__gopal12/",
   ],
