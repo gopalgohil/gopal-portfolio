@@ -428,6 +428,32 @@ kbd {
   color: var(--text-muted);
 }
 
+.about-social-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.72rem;
+  margin-top: 1.35rem;
+}
+
+.about-social-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1.5px solid var(--purple);
+  background: transparent;
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.about-social-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--pink);
+  background: rgba(168, 85, 247, 0.14);
+  box-shadow: 0 6px 20px rgba(236, 72, 153, 0.24);
+}
+
 /* ================================================================
    MY SKILLS EDITORIAL SECTION (Matches Reference Image)
    ================================================================ */
