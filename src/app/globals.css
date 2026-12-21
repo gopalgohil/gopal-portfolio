@@ -1618,9 +1618,7 @@ html[data-theme="light"] .footer-badge-pill {
     line-height: 1.18;
   }
   .hero-bio-right {
-    font-size: 0.93rem;
-    line-height: 1.62;
-    margin-top: 0;
+    display: none;
   }
   .hero-cta-row {
     display: grid;
