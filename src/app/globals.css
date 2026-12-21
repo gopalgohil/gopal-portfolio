@@ -70,6 +70,12 @@ textarea {
   color: inherit;
 }
 
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
 kbd {
   font-family: var(--font-mono);
   font-size: 0.72rem;
@@ -847,6 +853,43 @@ html[data-theme="light"] .device-phone {
   display: block;
 }
 
+.show-on-mobile-mode {
+  display: none;
+}
+
+.mobile-view-toggle {
+  display: none;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.22rem;
+  border-radius: 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+}
+
+.mobile-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.32rem 0.65rem;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mobile-toggle-btn.active {
+  background: var(--gradient-brand);
+  color: #ffffff;
+}
+
+.mobile-bottom-nav {
+  display: none;
+}
+
 .device-fallback {
   height: 100%;
   padding: 1.6rem 2rem;
@@ -1546,11 +1589,210 @@ html[data-theme="light"] .footer-badge-pill {
   html {
     font-size: 100%;
   }
+  .container {
+    width: calc(100% - 1.5rem);
+  }
+  .topbar-inner {
+    height: 64px;
+  }
   .nav-links {
     display: none;
   }
-  .glance-strip,
+  .contact-pill-btn {
+    padding: 0.42rem 0.8rem;
+    font-size: 0.82rem;
+  }
+  .hero-section {
+    padding-top: 1.75rem;
+    padding-bottom: 1.5rem;
+  }
+  .hero-eyebrow {
+    font-size: 1.85rem;
+    margin-bottom: 0.85rem;
+  }
+  .hero-cta-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-top: 1.45rem;
+  }
+  .hero-cta-row .btn {
+    width: 100%;
+    min-height: 46px;
+    padding: 0.65rem 0.85rem;
+  }
+
+  /* Native Mobile App Horizontal Snap Cards */
+  .glance-strip {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 0.8rem;
+    padding: 0.25rem 0.1rem 0.65rem;
+    margin-top: 1.75rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .glance-strip::-webkit-scrollbar,
+  .skill-cat-list::-webkit-scrollbar {
+    display: none;
+  }
+  .glance-item {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+    border-radius: 18px;
+    padding: 1.15rem;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+  }
+  .glance-item:active {
+    transform: scale(0.98);
+  }
+
+  /* Scrollable Skill Category Chips + 2-Col App Tiles */
+  .skill-cat-list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.35rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .skill-cat-pill {
+    flex-shrink: 0;
+  }
+  .work-stack-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+  .work-stack-item {
+    margin-left: 0;
+    padding: 0.68rem 0.78rem;
+    border-radius: 12px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    font-size: 0.86rem;
+  }
+
   .arch-grid {
     grid-template-columns: 1fr;
+  }
+
+  /* Mobile Projects App Showcase + Switcher */
+  .mobile-view-toggle {
+    display: inline-flex;
+  }
+  .showcase-stage {
+    gap: 0.5rem;
+  }
+  .showcase-arrow {
+    width: 32px;
+    height: 32px;
+  }
+  .device-tablet {
+    border-radius: 18px;
+    border-width: 2px;
+  }
+  .device-tablet.mobile-mode-active {
+    max-width: 280px;
+    margin-inline: auto;
+    aspect-ratio: 9 / 17.5;
+    border-radius: 26px;
+  }
+  .hide-on-mobile-mode {
+    display: none;
+  }
+  .show-on-mobile-mode.is-active {
+    display: block;
+  }
+  .thumb-item {
+    width: 78px;
+    height: 48px;
+  }
+
+  /* Experience & Education Mobile App Cards */
+  .editorial-timeline-section,
+  .projects-showcase-section,
+  .editorial-contact-section,
+  .skills-editorial {
+    padding-top: 3rem;
+  }
+  .editorial-timeline-list {
+    gap: 1.15rem;
+  }
+  .editorial-timeline-row {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 1.15rem;
+    gap: 0.9rem;
+  }
+  .editorial-date-line {
+    margin-top: 0.6rem;
+  }
+
+  /* Contact Touch-Friendly Inputs */
+  .contact-pills-grid {
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .contact-chip-btn {
+    justify-content: center;
+    min-height: 42px;
+  }
+  .form-row input,
+  .form-row textarea {
+    min-height: 46px;
+    font-size: 16px;
+  }
+  .contact-editorial-form .btn-gradient {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  /* Floating Bottom Mobile App Navigation Bar */
+  .mobile-bottom-nav {
+    position: fixed;
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    z-index: 50;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: center;
+    padding: 0.45rem 0.25rem;
+    border-radius: 20px;
+    background: color-mix(in srgb, var(--bg-card) 86%, transparent);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--border-accent);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+  }
+  .mobile-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    padding: 0.32rem 0.2rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    border-radius: 12px;
+    transition: color 0.18s ease, background 0.18s ease, transform 0.12s ease;
+  }
+  .mobile-nav-item:active {
+    transform: scale(0.94);
+    color: var(--pink);
+    background: rgba(236, 72, 153, 0.12);
+  }
+
+  .footer {
+    padding-bottom: 6.2rem;
+  }
+  .toast {
+    bottom: 5.5rem;
+    left: 1rem;
+    right: 1rem;
+    text-align: center;
   }
 }

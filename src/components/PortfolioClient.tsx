@@ -1,18 +1,24 @@
 "use client";
 
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion, MotionConfig } from "framer-motion";
 import {
   ArrowLeft,
   ArrowRight,
   ArrowUpRight,
+  Briefcase,
   Code2,
   FileText,
+  FolderGit2,
   Globe,
+  Home,
+  Layers,
   MapPin,
   MessageSquare,
   Moon,
   Phone,
+  Smartphone,
+  Monitor,
   Sun,
 } from "lucide-react";
 import { PORTFOLIO_DATA, SkillCategoryKey } from "@/data/portfolio";
@@ -26,6 +32,8 @@ export default function PortfolioClient() {
   const [activeArchId, setActiveArchId] = useState<string>("client");
   const [activeProjectIndex, setActiveProjectIndex] = useState<number>(0);
   const [slideDirection, setSlideDirection] = useState<"next" | "prev" | "fade">("fade");
+  const [mobilePreviewMode, setMobilePreviewMode] = useState<"mobile" | "desktop">("mobile");
+  const touchStartX = useRef<number | null>(null);
   const [cmdOpen, setCmdOpen] = useState(false);
   const [cmdQuery, setCmdQuery] = useState("");
   const [toast, setToast] = useState<string | null>(null);
@@ -645,12 +653,30 @@ export default function PortfolioClient() {
             </svg>
           </div>
 
-          <div className="section-header" style={{ marginBottom: "1.8rem" }}>
+          <div className="section-header" style={{ marginBottom: "1.4rem" }}>
             <h2 className="editorial-section-heading" style={{ margin: 0 }}>
               Projects
             </h2>
 
-            <div style={{ display: "flex", alignItems: "center", gap: "0.65rem" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.65rem", flexWrap: "wrap" }}>
+              {currentProject.mobileImage && (
+                <div className="mobile-view-toggle" role="group" aria-label="Preview device">
+                  <button
+                    type="button"
+                    className={`mobile-toggle-btn ${mobilePreviewMode === "mobile" ? "active" : ""}`}
+                    onClick={() => setMobilePreviewMode("mobile")}
+                  >
+                    <Smartphone size={13} /> Mobile
+                  </button>
+                  <button
+                    type="button"
+                    className={`mobile-toggle-btn ${mobilePreviewMode === "desktop" ? "active" : ""}`}
+                    onClick={() => setMobilePreviewMode("desktop")}
+                  >
+                    <Monitor size={13} /> Desktop
+                  </button>
+                </div>
+              )}
               <span style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>
                 {projectFilterSkill
                   ? `Filtered by ${projectFilterSkill} (${filteredProjects.length})`
@@ -672,7 +698,19 @@ export default function PortfolioClient() {
           </div>
 
           {/* Device Showcase Stage */}
-          <div className="showcase-stage">
+          <div
+            className="showcase-stage"
+            onTouchStart={(e) => {
+              touchStartX.current = e.changedTouches[0]?.clientX ?? null;
+            }}
+            onTouchEnd={(e) => {
+              if (touchStartX.current === null) return;
+              const delta = (e.changedTouches[0]?.clientX ?? 0) - touchStartX.current;
+              touchStartX.current = null;
+              if (delta < -45) handleNextProject();
+              else if (delta > 45) handlePrevProject();
+            }}
+          >
             <button
               type="button"
               className="showcase-arrow"
@@ -693,14 +731,35 @@ export default function PortfolioClient() {
                 transition={{ duration: 0.36, ease: [0.22, 1, 0.36, 1] }}
                 className="showcase-devices"
               >
-              {/* Desktop / Tablet Bezel */}
-              <div className="device-tablet">
+              {/* Desktop / Tablet Bezel (also serves Mobile toggle on small screens) */}
+              <div
+                className={`device-tablet ${
+                  currentProject.mobileImage && mobilePreviewMode === "mobile"
+                    ? "mobile-mode-active"
+                    : ""
+                }`}
+              >
                 {currentProject.desktopImage ? (
-                  <img
-                    src={currentProject.desktopImage}
-                    alt={`${currentProject.title} desktop preview`}
-                    className="device-img"
-                  />
+                  <>
+                    <img
+                      src={currentProject.desktopImage}
+                      alt={`${currentProject.title} desktop preview`}
+                      className={`device-img ${
+                        currentProject.mobileImage && mobilePreviewMode === "mobile"
+                          ? "hide-on-mobile-mode"
+                          : ""
+                      }`}
+                    />
+                    {currentProject.mobileImage && (
+                      <img
+                        src={currentProject.mobileImage}
+                        alt={`${currentProject.title} mobile preview`}
+                        className={`device-img show-on-mobile-mode ${
+                          mobilePreviewMode === "mobile" ? "is-active" : ""
+                        }`}
+                      />
+                    )}
+                  </>
                 ) : (
                   <div className="device-fallback">
                     <div className="device-fallback-bar">
@@ -1177,6 +1236,30 @@ export default function PortfolioClient() {
           </a>
         </div>
       </footer>
+
+      {/* Mobile App Floating Bottom Navigation Dock */}
+      <nav className="mobile-bottom-nav" aria-label="Mobile navigation">
+        <a href="#" className="mobile-nav-item">
+          <Home size={18} />
+          <span>Home</span>
+        </a>
+        <a href="#skills" className="mobile-nav-item">
+          <Layers size={18} />
+          <span>Skills</span>
+        </a>
+        <a href="#projects" className="mobile-nav-item">
+          <FolderGit2 size={18} />
+          <span>Projects</span>
+        </a>
+        <a href="#experience" className="mobile-nav-item">
+          <Briefcase size={18} />
+          <span>Work</span>
+        </a>
+        <a href="#contact" className="mobile-nav-item">
+          <MessageSquare size={18} />
+          <span>Contact</span>
+        </a>
+      </nav>
 
       {/* Command Palette */}
       {cmdOpen && (
