@@ -40,6 +40,7 @@ export default function PortfolioClient() {
   const [senderName, setSenderName] = useState("");
   const [senderEmail, setSenderEmail] = useState("");
   const [senderMessage, setSenderMessage] = useState("");
+  const [sending, setSending] = useState(false);
 
   useEffect(() => {
     const saved = window.localStorage.getItem("portfolio-theme");
@@ -205,16 +206,38 @@ export default function PortfolioClient() {
     );
   }, [cmdQuery, theme, toggleTheme, copyEmail]);
 
-  const handleContactSubmit = (e: React.FormEvent) => {
+  const handleContactSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!senderName.trim() || !senderEmail.trim() || !senderMessage.trim()) {
       showToast("Please fill in name, email, and message.");
       return;
     }
-    showToast(`Thanks ${senderName.trim()}! Message ready — connect a Next.js API route to send live.`);
-    setSenderName("");
-    setSenderEmail("");
-    setSenderMessage("");
+
+    setSending(true);
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: senderName.trim(),
+          email: senderEmail.trim(),
+          message: senderMessage.trim(),
+        }),
+      });
+      const data = (await res.json()) as { error?: string; message?: string };
+      if (!res.ok) {
+        showToast(data.error || "Could not send message. Please try again.");
+        return;
+      }
+      showToast(`Thanks ${senderName.trim()}! Message sent to Gopal.`);
+      setSenderName("");
+      setSenderEmail("");
+      setSenderMessage("");
+    } catch {
+      showToast("Network error — please try again or email directly.");
+    } finally {
+      setSending(false);
+    }
   };
 
   const slideVariants = {
@@ -1139,8 +1162,8 @@ export default function PortfolioClient() {
                 </div>
 
                 <div>
-                  <button type="submit" className="btn btn-gradient">
-                    Send Message
+                  <button type="submit" className="btn btn-gradient" disabled={sending}>
+                    {sending ? "Sending..." : "Send Message"}
                     <ArrowRight size={16} />
                   </button>
                 </div>
