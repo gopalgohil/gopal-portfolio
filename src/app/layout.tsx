@@ -1,0 +1,130 @@
+import type { Metadata } from "next";
+import "./globals.css";
+
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gopal-gohil.vercel.app";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Gopal Gohil — Full-Stack Web & Mobile Developer | Gopal.dev",
+    template: "%s | Gopal Gohil",
+  },
+  description:
+    "Gopal Gohil (Gopal Umeshbhai Gohil) is a Full-Stack Web & Mobile Developer from Vadodara, India. Pursuing MCA at Sigma University, BCA graduate from MSU, and Full-Stack Developer Intern at Digiflux Technologies Pvt. Ltd. Skilled in React.js, Next.js, React Native, NativeWind, Node.js, Express.js, MongoDB, Redis, and Docker.",
+  keywords: [
+    "Gopal Gohil",
+    "Who is Gopal Gohil",
+    "Gopal Umeshbhai Gohil",
+    "Gopal.dev",
+    "Gopal Gohil Vadodara",
+    "Gopal Gohil Full Stack Developer",
+    "Gopal Gohil Sigma University",
+    "Gopal Gohil Digiflux",
+    "Next.js Developer Vadodara",
+    "React Native Developer Vadodara",
+  ],
+  authors: [{ name: "Gopal Gohil", url: "https://github.com/Gopal-Gohil" }],
+  creator: "Gopal Gohil",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "profile",
+    firstName: "Gopal",
+    lastName: "Gohil",
+    username: "Gopal-Gohil",
+    title: "Gopal Gohil — Full-Stack Web & Mobile Developer",
+    description:
+      "Portfolio of Gopal Gohil (Gopal Umeshbhai Gohil) from Vadodara, India — MCA at Sigma University & Full-Stack Developer Intern at Digiflux Technologies Pvt. Ltd.",
+    url: SITE_URL,
+    siteName: "Gopal.dev Portfolio",
+    locale: "en_IN",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gopal Gohil — Full-Stack Web & Mobile Developer",
+    description:
+      "Portfolio of Gopal Gohil — React.js, Next.js, React Native, Node.js, Express.js, MongoDB, Redis & Docker.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-snippet": -1,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+    },
+  },
+};
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Gopal Gohil",
+  alternateName: ["Gopal Umeshbhai Gohil", "Gopal.dev"],
+  url: SITE_URL,
+  email: "mailto:gopalgohel249@gmail.com",
+  jobTitle: "Full-Stack Web & Mobile Developer",
+  description:
+    "Full-Stack Web & Mobile Developer from Vadodara, India pursuing MCA at Sigma University and working as a Full-Stack Developer Intern at Digiflux Technologies Pvt. Ltd.",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Vadodara",
+    addressRegion: "Gujarat",
+    addressCountry: "IN",
+  },
+  worksFor: {
+    "@type": "Organization",
+    name: "Digiflux Technologies Pvt. Ltd.",
+  },
+  alumniOf: [
+    {
+      "@type": "CollegeOrUniversity",
+      name: "Sigma University",
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      name: "The Maharaja Sayajirao University",
+    },
+  ],
+  knowsAbout: [
+    "React.js",
+    "Next.js",
+    "React Native",
+    "NativeWind",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Redis",
+    "Docker",
+    "TypeScript",
+    "JavaScript",
+    "PHP",
+    "Tailwind CSS",
+  ],
+  sameAs: [
+    "https://github.com/Gopal-Gohil",
+    "https://www.linkedin.com/in/gopal-gohil",
+    "https://www.instagram.com/__gopal12/",
+  ],
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" data-theme="dark">
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
+        {children}
+      </body>
+    </html>
+  );
+}
