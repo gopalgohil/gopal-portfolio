@@ -71,15 +71,15 @@ export const PORTFOLIO_DATA = {
     eyebrow: "hello world",
     shortBioBefore: "Hello, I'm Gopal, a ",
     shortBioUnderline1: "Full-Stack Developer",
-    shortBioMiddle: " pursuing ",
-    shortBioUnderline2: "MCA at Sigma University",
-    shortBioAfter: " — currently interning at ",
-    shortBioUnderline3: "Digiflux Technologies Pvt. Ltd.",
+    shortBioMiddle: " with ",
+    shortBioUnderline2: "6+ months internship experience",
+    shortBioAfter: " — ",
+    shortBioUnderline3: "open to full-time roles",
     shortBioEnd: " building scalable web & mobile apps.",
     approachLead: "My approach to the work is",
     approachItalic: "logic, consistency, and scalability",
     aboutParagraph:
-      "Enthusiastic web & mobile developer from Vadodara, India (Full Name: Gopal Umeshbhai Gohil). Currently pursuing MCA at Sigma University (2025–2027) after completing BCA at The Maharaja Sayajirao University (2022–2025), and working as a Full-Stack Developer Intern at Digiflux Technologies Pvt. Ltd. Experienced across React.js, Next.js, React Native, NativeWind, Node.js, Express.js, MongoDB, Redis, and Docker.",
+      "Full-Stack Web & Mobile Developer from Vadodara, India (Full Name: Gopal Umeshbhai Gohil), currently open to full-time opportunities. Recently completed a 6-month Full-Stack Developer Internship at Digiflux Technologies Pvt. Ltd. alongside prior frontend internships, while pursuing MCA at Sigma University (2025–2027) after BCA from MSU (2022–2025). Experienced in React.js, Next.js, React Native, NativeWind, Node.js, Express.js, MongoDB, Redis, and Docker.",
     location: "Vadodara, India",
     phone: "7041805160",
     email: "gopalgohel249@gmail.com",
@@ -89,17 +89,17 @@ export const PORTFOLIO_DATA = {
     linkedinLabel: "Gopal Gohil",
     instagram: "https://www.instagram.com/__gopal12/",
     languages: ["English", "Hindi", "Gujarati"],
-    internshipBadge: "Full-Stack Intern @ Digiflux Technologies Pvt. Ltd.",
+    internshipBadge: "Open to Full-Time Roles • Immediate Joiner",
     educationBadge: "MCA • Sigma University",
     resumeUrl: "/Gopal_Gohil_Resume.pdf",
   },
 
   atAGlance: [
     {
-      kicker: "CURRENT INTERNSHIP",
-      title: "Digiflux Technologies Pvt. Ltd.",
-      subtitle: "Full-Stack Developer Intern • 2026/05 – 2026/09",
-      meta: "Active",
+      kicker: "AVAILABILITY",
+      title: "Open to Full-Time Roles",
+      subtitle: "6-Month Full-Stack @ Digiflux (Completed)",
+      meta: "Hire Ready",
     },
     {
       kicker: "EDUCATION",
@@ -128,7 +128,7 @@ export const PORTFOLIO_DATA = {
     paragraph1:
       "My go-to stack is Next.js & React.js for web and React Native with NativeWind for mobile apps, paired with Node.js and Express.js on the backend — backed by MongoDB and Redis for high-speed caching.",
     paragraph2:
-      "Currently applying this end-to-end stack at Digiflux Technologies Pvt. Ltd. (after completing a Frontend Internship at Technobits Pvt. Ltd.) alongside my MCA at Sigma University, shipping responsive UIs, REST APIs, and Dockerized workflows.",
+      "Completed a 6-month Full-Stack internship at Digiflux Technologies Pvt. Ltd. as well as prior Frontend internships at Technobits Pvt. Ltd. and Evol Technobits Digital Pvt. Ltd., alongside my MCA at Sigma University — shipping responsive UIs, REST APIs, and Dockerized workflows.",
     categories: [
       { key: "frontend", label: "Frontend" },
       { key: "mobile", label: "Mobile" },
@@ -317,11 +317,11 @@ export const PORTFOLIO_DATA = {
     {
       role: "Full Stack Developer Intern",
       company: "Digiflux Technologies Pvt. Ltd.",
-      duration: "2026/05 — 2026/09 (6 Months)",
+      duration: "2026/05 — 2026/09 (6 Months • Completed)",
       location: "Vadodara, India",
       paragraphs: [
-        "Working on full-stack web application development using React.js, Next.js, Node.js, Express.js, MongoDB, and Tailwind CSS — alongside Redis caching and Dockerized development workflows.",
-        "Building responsive, user-friendly application interfaces, integrating secure REST APIs, and collaborating with the engineering team through Git and GitHub.",
+        "Completed a 6-month full-stack web application internship using React.js, Next.js, Node.js, Express.js, MongoDB, and Tailwind CSS — alongside Redis caching and Dockerized development workflows.",
+        "Built responsive, user-friendly application interfaces, integrated secure REST APIs, and collaborated with the engineering team on live production modules using Git and GitHub.",
       ],
     },
     {

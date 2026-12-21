@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | Gopal Gohil",
   },
   description:
-    "Gopal Gohil (Gopal Umeshbhai Gohil) is a Full-Stack Web & Mobile Developer from Vadodara, India. Pursuing MCA at Sigma University, BCA graduate from MSU, and Full-Stack Developer Intern at Digiflux Technologies Pvt. Ltd. Skilled in React.js, Next.js, React Native, NativeWind, Node.js, Express.js, MongoDB, Redis, and Docker.",
+    "Gopal Gohil (Gopal Umeshbhai Gohil) is a Full-Stack Web & Mobile Developer from Vadodara, India, open to full-time roles. Completed a 6-month Full-Stack Developer Internship at Digiflux Technologies Pvt. Ltd., pursuing MCA at Sigma University, and skilled in React.js, Next.js, React Native, NativeWind, Node.js, Express.js, MongoDB, Redis, and Docker.",
   keywords: [
     "Gopal Gohil",
     "Who is Gopal Gohil",
@@ -78,7 +78,7 @@ const personJsonLd = {
   email: "mailto:gopalgohel249@gmail.com",
   jobTitle: "Full-Stack Web & Mobile Developer",
   description:
-    "Full-Stack Web & Mobile Developer from Vadodara, India pursuing MCA at Sigma University and working as a Full-Stack Developer Intern at Digiflux Technologies Pvt. Ltd.",
+    "Full-Stack Web & Mobile Developer from Vadodara, India, open to full-time roles. Completed a 6-month Full-Stack Developer Internship at Digiflux Technologies Pvt. Ltd. while pursuing MCA at Sigma University.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Vadodara",
