@@ -29,7 +29,6 @@ export default function PortfolioClient() {
   const [skillCategory, setSkillCategory] = useState<SkillCategoryKey>("all");
   const [selectedSkillName, setSelectedSkillName] = useState<string>("React.js");
   const [projectFilterSkill, setProjectFilterSkill] = useState<string | null>(null);
-  const [activeArchId, setActiveArchId] = useState<string>("client");
   const [activeProjectIndex, setActiveProjectIndex] = useState<number>(0);
   const [slideDirection, setSlideDirection] = useState<"next" | "prev" | "fade">("fade");
   const [mobilePreviewMode, setMobilePreviewMode] = useState<"mobile" | "desktop">("mobile");
@@ -94,13 +93,6 @@ export default function PortfolioClient() {
       PORTFOLIO_DATA.workStack[0]
     );
   }, [selectedSkillName]);
-
-  const activeArchNode = useMemo(() => {
-    return (
-      PORTFOLIO_DATA.architectureFlow.find((n) => n.id === activeArchId) ??
-      PORTFOLIO_DATA.architectureFlow[0]
-    );
-  }, [activeArchId]);
 
   const filteredProjects = useMemo(() => {
     if (!projectFilterSkill) return PORTFOLIO_DATA.projects;
@@ -575,58 +567,6 @@ export default function PortfolioClient() {
                 <span className="badge-pill">{inspectedSkill.categoryLabel}</span>
               </div>
             </motion.div>
-          </div>
-        </motion.section>
-
-        {/* INTERACTIVE FULL-STACK REQUEST PIPELINE */}
-        <motion.section
-          className="section-block"
-          aria-label="Interactive stack pipeline"
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.15 }}
-          transition={{ duration: 0.52, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <div className="panel-card">
-            <div className="glance-top">
-              <span className="kicker">HOW MY STACK CONNECTS (TAP A LAYER)</span>
-              <span className="badge-pill">{activeArchNode.metric}</span>
-            </div>
-
-            <div className="arch-grid">
-              {PORTFOLIO_DATA.architectureFlow.map((node, idx) => (
-                <motion.button
-                  key={node.id}
-                  type="button"
-                  className={`arch-node ${activeArchId === node.id ? "active" : ""}`}
-                  onClick={() => setActiveArchId(node.id)}
-                  initial={{ opacity: 0, x: idx < 2 ? -32 : 32 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: false, amount: 0.2 }}
-                  transition={{
-                    duration: 0.5,
-                    delay: idx * 0.06,
-                    ease: [0.22, 1, 0.36, 1],
-                  }}
-                  whileHover={{ y: -3 }}
-                >
-                  <div className="arch-node-top">
-                    <span>STEP {node.step}</span>
-                    <span>{node.metric}</span>
-                  </div>
-                  <strong>{node.title}</strong>
-                  <span>{node.tech}</span>
-                </motion.button>
-              ))}
-            </div>
-
-            <div className="inspector-box" aria-live="polite">
-              <div className="glance-top">
-                <strong>{activeArchNode.tech}</strong>
-                <span className="badge-pill">{activeArchNode.metric}</span>
-              </div>
-              <p>{activeArchNode.detail}</p>
-            </div>
           </div>
         </motion.section>
 
