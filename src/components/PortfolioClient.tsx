@@ -39,6 +39,7 @@ export default function PortfolioClient() {
 
   const [senderName, setSenderName] = useState("");
   const [senderEmail, setSenderEmail] = useState("");
+  const [senderPhone, setSenderPhone] = useState("");
   const [senderMessage, setSenderMessage] = useState("");
   const [sending, setSending] = useState(false);
 
@@ -221,6 +222,7 @@ export default function PortfolioClient() {
         body: JSON.stringify({
           name: senderName.trim(),
           email: senderEmail.trim(),
+          phone: senderPhone.trim(),
           message: senderMessage.trim(),
         }),
       });
@@ -232,6 +234,7 @@ export default function PortfolioClient() {
       showToast(`Thanks ${senderName.trim()}! Message sent to Gopal.`);
       setSenderName("");
       setSenderEmail("");
+      setSenderPhone("");
       setSenderMessage("");
     } catch {
       showToast("Network error — please try again or email directly.");
@@ -1148,6 +1151,17 @@ export default function PortfolioClient() {
                       onChange={(e) => setSenderEmail(e.target.value)}
                     />
                   </div>
+                </div>
+
+                <div className="form-row">
+                  <label htmlFor="sender-phone">Contact Number (Optional)</label>
+                  <input
+                    id="sender-phone"
+                    type="tel"
+                    placeholder="+91 98765 43210"
+                    value={senderPhone}
+                    onChange={(e) => setSenderPhone(e.target.value)}
+                  />
                 </div>
 
                 <div className="form-row">

@@ -15,11 +15,13 @@ export async function POST(request: Request) {
     const body = (await request.json()) as {
       name?: string;
       email?: string;
+      phone?: string;
       message?: string;
     };
 
     const name = body.name?.trim() ?? "";
     const email = body.email?.trim() ?? "";
+    const phone = body.phone?.trim() ?? "";
     const message = body.message?.trim() ?? "";
 
     if (!name || !email || !message) {
@@ -60,6 +62,7 @@ export async function POST(request: Request) {
 
     const safeName = escapeHtml(name);
     const safeEmail = escapeHtml(email);
+    const safePhone = escapeHtml(phone || "Not provided");
     const safeMessage = escapeHtml(message).replace(/\n/g, "<br />");
 
     await transporter.sendMail({
@@ -67,12 +70,13 @@ export async function POST(request: Request) {
       to: "gopalgohel249@gmail.com",
       replyTo: email,
       subject: `New Portfolio Inquiry from ${name}`,
-      text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
+      text: `Name: ${name}\nEmail: ${email}\nContact Number: ${phone || "Not provided"}\n\nMessage:\n${message}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e5e7eb; border-radius: 12px;">
           <h2 style="margin: 0 0 12px; color: #111827;">New Message from Gopal.dev Portfolio</h2>
           <p style="margin: 6px 0;"><strong>Name:</strong> ${safeName}</p>
           <p style="margin: 6px 0;"><strong>Email:</strong> <a href="mailto:${safeEmail}">${safeEmail}</a></p>
+          <p style="margin: 6px 0;"><strong>Contact Number:</strong> ${safePhone}</p>
           <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 16px 0;" />
           <p style="margin: 0 0 6px;"><strong>Message:</strong></p>
           <p style="margin: 0; line-height: 1.6; color: #374151;">${safeMessage}</p>
