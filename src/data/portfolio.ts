@@ -128,7 +128,7 @@ export const PORTFOLIO_DATA = {
     paragraph1:
       "My go-to stack is Next.js & React.js for web and React Native with NativeWind for mobile apps, paired with Node.js and Express.js on the backend — backed by MongoDB and Redis for high-speed caching.",
     paragraph2:
-      "Currently applying this end-to-end stack at Digiflux Technologies Pvt. Ltd. (after completing a 1-year Frontend Internship at Technobits Pvt. Ltd.) alongside my MCA at Sigma University, shipping responsive UIs, REST APIs, and Dockerized workflows.",
+      "Currently applying this end-to-end stack at Digiflux Technologies Pvt. Ltd. (after completing a Frontend Internship at Technobits Pvt. Ltd.) alongside my MCA at Sigma University, shipping responsive UIs, REST APIs, and Dockerized workflows.",
     categories: [
       { key: "frontend", label: "Frontend" },
       { key: "mobile", label: "Mobile" },
@@ -327,7 +327,7 @@ export const PORTFOLIO_DATA = {
     {
       role: "Frontend Development Intern",
       company: "Technobits Pvt. Ltd.",
-      duration: "2024/12 — 2025/12",
+      duration: "2024/12 — 2025/03",
       location: "Vadodara, India",
       paragraphs: [
         "Completed a frontend development internship focused on HTML5, CSS3, JavaScript, React.js, and Tailwind CSS to deliver responsive web interfaces and improve code efficiency.",

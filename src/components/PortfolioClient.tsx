@@ -214,6 +214,12 @@ export default function PortfolioClient() {
       return;
     }
 
+    const cleanPhone = senderPhone.trim();
+    if (cleanPhone && !/^\d{9,10}$/.test(cleanPhone)) {
+      showToast("Contact number must be 9 or 10 digits.");
+      return;
+    }
+
     setSending(true);
     try {
       const res = await fetch("/api/contact", {
@@ -1158,9 +1164,13 @@ export default function PortfolioClient() {
                   <input
                     id="sender-phone"
                     type="tel"
-                    placeholder="+91 98765 43210"
+                    inputMode="numeric"
+                    maxLength={10}
+                    placeholder="9876543210"
                     value={senderPhone}
-                    onChange={(e) => setSenderPhone(e.target.value)}
+                    onChange={(e) =>
+                      setSenderPhone(e.target.value.replace(/\D/g, "").slice(0, 10))
+                    }
                   />
                 </div>
 

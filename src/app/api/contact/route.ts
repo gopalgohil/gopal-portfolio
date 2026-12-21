@@ -39,6 +39,13 @@ export async function POST(request: Request) {
       );
     }
 
+    if (phone && !/^\d{9,10}$/.test(phone)) {
+      return NextResponse.json(
+        { error: "Contact number must contain 9 or 10 digits only." },
+        { status: 400 }
+      );
+    }
+
     const gmailUser = process.env.GMAIL_USER || "gopalgohel249@gmail.com";
     const gmailAppPassword = process.env.GMAIL_APP_PASSWORD;
 
