@@ -750,7 +750,7 @@ export default function PortfolioClient() {
                       ))}
                     </div>
                     <span className="device-placeholder-note">
-                      Desktop screenshot ready to plug in
+                      MERN Full-Stack • JWT &amp; OTP Auth
                     </span>
                   </div>
                 )}
@@ -768,7 +768,7 @@ export default function PortfolioClient() {
                   <div className="phone-fallback">
                     <div className="phone-notch" />
                     <span className="kicker" style={{ fontSize: "0.62rem" }}>
-                      MOBILE VIEW
+                      RESPONSIVE UI
                     </span>
                     <strong className="phone-fallback-title">{currentProject.title.split("—")[0]}</strong>
                     <p className="phone-fallback-sub">{currentProject.badge}</p>
@@ -1122,7 +1122,7 @@ export default function PortfolioClient() {
               transition={{ duration: 0.58, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
             >
               <p className="contact-intro-copy">
-                Best way to reach out is{" "}
+                Reach out directly at{" "}
                 <button
                   type="button"
                   className="inline-email-link"
@@ -1130,9 +1130,9 @@ export default function PortfolioClient() {
                 >
                   {PORTFOLIO_DATA.profile.email}
                 </button>{" "}
-                or just simply fill out the form below.
+                or send a quick message below.
                 <br />
-                Don&apos;t be shy, I love to talk to new people and make new connections
+                Open to full-time developer roles, product teams, and engineering collaborations.
               </p>
 
               <form className="contact-editorial-form" onSubmit={handleContactSubmit} noValidate>
@@ -1142,7 +1142,7 @@ export default function PortfolioClient() {
                     <input
                       id="sender-name"
                       type="text"
-                      placeholder="John Doe"
+                      placeholder="Aarav Patel"
                       value={senderName}
                       onChange={(e) => setSenderName(e.target.value)}
                     />
@@ -1152,7 +1152,7 @@ export default function PortfolioClient() {
                     <input
                       id="sender-email"
                       type="email"
-                      placeholder="john@company.com"
+                      placeholder="aarav@company.com"
                       value={senderEmail}
                       onChange={(e) => setSenderEmail(e.target.value)}
                     />
@@ -1179,7 +1179,7 @@ export default function PortfolioClient() {
                   <textarea
                     id="sender-message"
                     rows={5}
-                    placeholder="Hi Gopal, I'd love to connect with you..."
+                    placeholder="Share details about the role, project, or timeline..."
                     value={senderMessage}
                     onChange={(e) => setSenderMessage(e.target.value)}
                   />
@@ -1202,24 +1202,25 @@ export default function PortfolioClient() {
           <div className="footer-left-col">
             <div className="footer-credits">
               <div>
-                <span className="footer-label">Crafted By</span>
+                <span className="footer-label">Designed &amp; Built by</span>
                 <span className="footer-value serif-italic">{PORTFOLIO_DATA.profile.name}</span>
               </div>
               <div>
-                <span className="footer-label">Crafted Using</span>
+                <span className="footer-label">Built with</span>
                 <span className="footer-value serif-italic">
-                  Next.js App Router, TypeScript, React
+                  Next.js, TypeScript, Framer Motion
                 </span>
               </div>
             </div>
             <p className="footer-note">
-              Built with care in <span className="underline-muted">{PORTFOLIO_DATA.profile.location}</span>
+              © 2026 {PORTFOLIO_DATA.profile.name} •{" "}
+              <span className="underline-muted">{PORTFOLIO_DATA.profile.location}</span>
             </p>
           </div>
 
           <a href="#" className="footer-badge-pill">
-            <span>Next.js Portfolio •</span>
-            <strong>{PORTFOLIO_DATA.profile.handle}</strong>
+            <span>Deployed on ▲</span>
+            <strong>Vercel</strong>
           </a>
         </div>
       </footer>

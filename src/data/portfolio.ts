@@ -79,7 +79,7 @@ export const PORTFOLIO_DATA = {
     approachLead: "My approach to the work is",
     approachItalic: "logic, consistency, and scalability",
     aboutParagraph:
-      "Full-Stack Web & Mobile Developer from Vadodara, India (Full Name: Gopal Umeshbhai Gohil), currently open to full-time opportunities. Recently completed a 6-month Full-Stack Developer Internship at Digiflux Technologies Pvt. Ltd. alongside prior frontend internships, while pursuing MCA at Sigma University (2025–2027) after BCA from MSU (2022–2025). Experienced in React.js, Next.js, React Native, NativeWind, Node.js, Express.js, MongoDB, Redis, and Docker.",
+      "I'm Gopal Umeshbhai Gohil, a Full-Stack Web & Mobile Developer based in Vadodara, India. After completing my BCA at The Maharaja Sayajirao University (2022–2025) and a 6-month Full-Stack Developer internship at Digiflux Technologies Pvt. Ltd., I'm pursuing my MCA at Sigma University (2025–2027) and open to full-time engineering roles across React, Next.js, React Native, Node.js, MongoDB, Redis, and Docker.",
     location: "Vadodara, India",
     phone: "7041805160",
     email: "gopalgohel249@gmail.com",
@@ -96,10 +96,10 @@ export const PORTFOLIO_DATA = {
 
   atAGlance: [
     {
-      kicker: "AVAILABILITY",
-      title: "Open to Full-Time Roles",
-      subtitle: "6-Month Full-Stack @ Digiflux (Completed)",
-      meta: "Hire Ready",
+      kicker: "STATUS",
+      title: "Open to Full-Time",
+      subtitle: "Immediate Joiner • 6 Mo @ Digiflux",
+      meta: "Available",
     },
     {
       kicker: "EDUCATION",
@@ -126,9 +126,9 @@ export const PORTFOLIO_DATA = {
     leftLead: "I build things for the people",
     leftItalic: "I can Design, Develop, Deploy",
     paragraph1:
-      "My go-to stack is Next.js & React.js for web and React Native with NativeWind for mobile apps, paired with Node.js and Express.js on the backend — backed by MongoDB and Redis for high-speed caching.",
+      "My primary stack revolves around React.js, Next.js, and Tailwind CSS for web, React Native with NativeWind for mobile, and Node.js + Express.js on the backend with MongoDB and Redis.",
     paragraph2:
-      "Completed a 6-month Full-Stack internship at Digiflux Technologies Pvt. Ltd. as well as prior Frontend internships at Technobits Pvt. Ltd. and Evol Technobits Digital Pvt. Ltd., alongside my MCA at Sigma University — shipping responsive UIs, REST APIs, and Dockerized workflows.",
+      "I've applied this stack across three industry internships — most recently a 6-month Full-Stack role at Digiflux Technologies Pvt. Ltd. — alongside production projects and my MCA coursework at Sigma University.",
     categories: [
       { key: "frontend", label: "Frontend" },
       { key: "mobile", label: "Mobile" },
@@ -146,9 +146,9 @@ export const PORTFOLIO_DATA = {
       name: "React.js",
       category: "frontend",
       categoryLabel: "Frontend",
-      tagline: "Component Architecture & Interactive UI",
+      tagline: "Component Architecture & State",
       description:
-        "Crafting modular, responsive user interfaces with reusable hooks, clean state flows, and smooth interactions.",
+        "Reusable hooks, predictable state flows, and fast client-side rendering for interactive web UIs.",
       iconType: "react",
     },
     {
@@ -156,9 +156,9 @@ export const PORTFOLIO_DATA = {
       name: "Next.js",
       category: "frontend",
       categoryLabel: "Frontend",
-      tagline: "App Router, SSR & Performance",
+      tagline: "App Router, SSR & API Routes",
       description:
-        "Building SEO-friendly, high-speed web applications like Retro-Flow & Cravingza with Server Components and API integration.",
+        "Production web apps like Retro-Flow and Cravingza built with Server Components, SEO metadata, and API integration.",
       iconType: "nextjs",
     },
     {
@@ -166,9 +166,9 @@ export const PORTFOLIO_DATA = {
       name: "React Native",
       category: "mobile",
       categoryLabel: "Mobile",
-      tagline: "Cross-Platform iOS & Android Apps",
+      tagline: "iOS & Android Mobile Apps",
       description:
-        "Building smooth cross-platform mobile applications sharing React patterns and clean REST API integrations.",
+        "Cross-platform mobile apps sharing React architecture and clean REST API integration.",
       iconType: "reactnative",
     },
     {
@@ -176,9 +176,9 @@ export const PORTFOLIO_DATA = {
       name: "NativeWind",
       category: "mobile",
       categoryLabel: "Mobile",
-      tagline: "Tailwind CSS for React Native",
+      tagline: "Tailwind Styling for Mobile",
       description:
-        "Styling mobile screens rapidly with consistent utility classes, dark-mode tokens, and responsive layouts.",
+        "Consistent utility styling, dark/light themes, and responsive mobile layouts.",
       iconType: "nativewind",
     },
     {
@@ -188,7 +188,7 @@ export const PORTFOLIO_DATA = {
       categoryLabel: "Backend",
       tagline: "Event-Driven Server Runtime",
       description:
-        "Developing non-blocking backend services, OTP/email workflows, payment integrations, and modular API layers.",
+        "Backend services, OTP/email flows, Razorpay payment hooks, and modular REST API layers.",
       iconType: "node",
     },
     {
@@ -198,7 +198,7 @@ export const PORTFOLIO_DATA = {
       categoryLabel: "Backend",
       tagline: "REST APIs, RBAC & JWT Auth",
       description:
-        "Structuring scalable REST endpoints, JWT authentication, role-based access control, and centralized error handling.",
+        "Structured REST endpoints, JWT auth, role-based access control, and centralized error handling.",
       iconType: "express",
     },
     {
@@ -206,9 +206,9 @@ export const PORTFOLIO_DATA = {
       name: "MongoDB",
       category: "databases",
       categoryLabel: "Databases",
-      tagline: "MongoDB Atlas & Schema Design",
+      tagline: "MongoDB Atlas & Indexing",
       description:
-        "Designing flexible document schemas, compound indexes, and queries powering production full-stack apps.",
+        "Document schema design, compound indexes, and queries powering production applications.",
       iconType: "mongodb",
     },
     {
@@ -216,9 +216,9 @@ export const PORTFOLIO_DATA = {
       name: "Redis",
       category: "caching",
       categoryLabel: "Caching",
-      tagline: "In-Memory Caching & Rate Limiting",
+      tagline: "In-Memory Cache & Rate Limits",
       description:
-        "Reducing database load and API latency using cache-aside patterns, session storage, and rate limiting.",
+        "Cache-aside query caching, session storage, and API rate limiting to cut database load.",
       iconType: "redis",
     },
     {
@@ -226,9 +226,9 @@ export const PORTFOLIO_DATA = {
       name: "Docker",
       category: "devops",
       categoryLabel: "DevOps",
-      tagline: "Containers & Multi-Service Compose",
+      tagline: "Containers & Compose",
       description:
-        "Containerizing Next.js, Express, MongoDB, and Redis into reproducible environments with Dockerfiles & Compose.",
+        "Containerized Next.js, Express, MongoDB, and Redis setups using Dockerfiles and Docker Compose.",
       iconType: "docker",
     },
     {
@@ -320,8 +320,8 @@ export const PORTFOLIO_DATA = {
       duration: "2026/05 — 2026/09 (6 Months • Completed)",
       location: "Vadodara, India",
       paragraphs: [
-        "Completed a 6-month full-stack web application internship using React.js, Next.js, Node.js, Express.js, MongoDB, and Tailwind CSS — alongside Redis caching and Dockerized development workflows.",
-        "Built responsive, user-friendly application interfaces, integrated secure REST APIs, and collaborated with the engineering team on live production modules using Git and GitHub.",
+        "Completed a 6-month full-stack engineering internship working across React.js, Next.js, Node.js, Express.js, MongoDB, Tailwind CSS, Redis, and Docker.",
+        "Built responsive interfaces, connected REST APIs to production databases, and shipped features collaboratively via Git and GitHub.",
       ],
     },
     {
@@ -330,8 +330,8 @@ export const PORTFOLIO_DATA = {
       duration: "2024/12 — 2025/03",
       location: "Vadodara, India",
       paragraphs: [
-        "Completed a frontend development internship focused on HTML5, CSS3, JavaScript, React.js, and Tailwind CSS to deliver responsive web interfaces and improve code efficiency.",
-        "Explored backend fundamentals with MongoDB, Express.js, and Node.js, contributing directly to full-stack project development.",
+        "Worked on frontend interfaces using HTML5, CSS3, JavaScript, React.js, and Tailwind CSS with a focus on clean component structure and responsiveness.",
+        "Also worked with MongoDB, Express.js, and Node.js fundamentals to support full-stack features.",
       ],
     },
     {
