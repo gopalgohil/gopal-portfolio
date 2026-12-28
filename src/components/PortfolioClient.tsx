@@ -1199,7 +1199,7 @@ export default function PortfolioClient() {
                     <input
                       id="sender-name"
                       type="text"
-                      placeholder="Aarav Patel"
+                      placeholder="Enter the name"
                       value={senderName}
                       onChange={(e) => setSenderName(e.target.value)}
                     />
@@ -1209,7 +1209,7 @@ export default function PortfolioClient() {
                     <input
                       id="sender-email"
                       type="email"
-                      placeholder="aarav@company.com"
+                      placeholder="Enter the email"
                       value={senderEmail}
                       onChange={(e) => setSenderEmail(e.target.value)}
                     />
