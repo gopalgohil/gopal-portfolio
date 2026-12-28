@@ -469,6 +469,8 @@ export const PORTFOLIO_DATA = {
         { bold: "JWT + OTP", text: "Firebase & Nodemailer Auth" },
         { bold: "Full CRUD", text: "Budgets & Expense Analytics" },
       ],
+      desktopImage: "/projects/spendwise-desktop.jpg",
+      mobileImage: "/projects/spendwise-mobile.png",
       liveUrl: "https://github.com/gopalgohil",
       repoUrl: "https://github.com/gopalgohil",
     },
