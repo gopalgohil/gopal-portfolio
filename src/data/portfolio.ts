@@ -471,7 +471,7 @@ export const PORTFOLIO_DATA = {
       ],
       desktopImage: "/projects/spendwise-desktop.jpg",
       mobileImage: "/projects/spendwise-mobile.png",
-      liveUrl: "https://github.com/gopalgohil",
+      liveUrl: "https://expense-tracker-omega-one-84.vercel.app/dashboard",
       repoUrl: "https://github.com/gopalgohil",
     },
   ] as ProjectItem[],
