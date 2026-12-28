@@ -85,7 +85,7 @@ export const PORTFOLIO_DATA = {
     email: "gopalgohel249@gmail.com",
     github: "https://github.com/gopalgohil",
     githubLabel: "github.com/gopalgohil",
-    linkedin: "https://www.linkedin.com/in/gopal-gohil",
+    linkedin: "https://www.linkedin.com/in/gopal-gohil-650606278/",
     linkedinLabel: "Gopal Gohil",
     instagram: "https://www.instagram.com/__gopal12/",
     languages: ["English", "Hindi", "Gujarati"],
