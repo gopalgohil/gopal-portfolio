@@ -448,7 +448,7 @@ export const PORTFOLIO_DATA = {
       desktopImage: "/projects/cravingza-desktop.jpg",
       mobileImage: "/projects/cravingza-mobile.jpg",
       liveUrl: "https://cravingza.vercel.app/",
-      repoUrl: "https://github.com/gopalgohil",
+      repoUrl: "https://github.com/gopalgohil/Cravingza",
     },
     {
       id: "retro-flow",
