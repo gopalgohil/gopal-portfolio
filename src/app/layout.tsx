@@ -160,6 +160,8 @@ const structuredDataGraph = {
         "Node.js",
         "Express.js",
         "MongoDB",
+        "PostgreSQL",
+        "Prisma ORM",
         "Redis",
         "Docker",
         "TypeScript",
@@ -215,6 +217,17 @@ const structuredDataGraph = {
           description:
             "MERN full-stack expense and budget tracker with Firebase Authentication, JWT security, Nodemailer OTP verification, and analytics dashboard.",
         },
+        {
+          "@type": "SoftwareApplication",
+          position: 4,
+          name: "Performance Appraisal — Employee Performance Management",
+          applicationCategory: "BusinessApplication",
+          operatingSystem: "Web",
+          url: "https://github.com/gopalgohil",
+          author: { "@id": `${SITE_URL}/#person` },
+          description:
+            "Full-stack employee performance appraisal platform using React.js, Node.js, Express.js, PostgreSQL, Prisma ORM, Redis, and RBAC.",
+        },
       ],
     },
     {
@@ -234,7 +247,7 @@ const structuredDataGraph = {
           name: "What skills and projects does Gopal Gohil have?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Gopal Gohil works with React.js, Next.js, React Native, NativeWind, Node.js, Express.js, MongoDB, Redis, Docker, TypeScript, and Tailwind CSS. His featured live projects include Cravingza (food ordering platform), Retro-Flow (sprint and project management app), and SpendWise (expense tracker).",
+            text: "Gopal Gohil works with React.js, Next.js, React Native, NativeWind, Node.js, Express.js, PostgreSQL, Prisma ORM, MongoDB, Redis, Docker, TypeScript, and Tailwind CSS. His featured projects include Cravingza (food ordering platform), Retro-Flow (sprint and project management app), SpendWise (expense tracker), and Performance Appraisal (employee management system).",
           },
         },
         {

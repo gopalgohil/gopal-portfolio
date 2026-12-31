@@ -54,6 +54,21 @@ export function StackIcon({ type }: { type: WorkStackItem["iconType"] }) {
           <path d="M12 9v12" strokeLinecap="round" />
         </svg>
       );
+    case "postgresql":
+      return (
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65">
+          <ellipse cx="12" cy="6.5" rx="7.5" ry="3.2" />
+          <path d="M4.5 6.5v10.5c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2V6.5" />
+          <path d="M4.5 11.8c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2" />
+        </svg>
+      );
+    case "prisma":
+      return (
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round">
+          <path d="M12 3L4 17.5l8 3.5 8-3.5L12 3z" />
+          <path d="M12 3v18" />
+        </svg>
+      );
     case "redis":
       return (
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7">

@@ -22,6 +22,8 @@ export interface WorkStackItem {
   | "node"
   | "express"
   | "mongodb"
+  | "postgresql"
+  | "prisma"
   | "redis"
   | "docker"
   | "ts"
@@ -210,6 +212,26 @@ export const PORTFOLIO_DATA = {
       description:
         "Document schema design, compound indexes, and queries powering production applications.",
       iconType: "mongodb",
+    },
+    {
+      id: "postgresql",
+      name: "PostgreSQL",
+      category: "databases",
+      categoryLabel: "Databases",
+      tagline: "Relational SQL & Performance",
+      description:
+        "Structured relational schemas, foreign-key integrity, and optimized queries for enterprise apps.",
+      iconType: "postgresql",
+    },
+    {
+      id: "prisma",
+      name: "Prisma ORM",
+      category: "databases",
+      categoryLabel: "Databases",
+      tagline: "Type-Safe Database Client",
+      description:
+        "Schema migrations, type-safe PostgreSQL queries, and clean relational data modeling.",
+      iconType: "prisma",
     },
     {
       id: "redis",
@@ -473,6 +495,27 @@ export const PORTFOLIO_DATA = {
       mobileImage: "/projects/spendwise-mobile.png",
       liveUrl: "https://expense-tracker-omega-one-84.vercel.app/dashboard",
       repoUrl: "https://github.com/gopalgohil/Expense_Tracker",
+    },
+    {
+      id: "appraisal",
+      title: "Performance Appraisal — Employee Performance Management",
+      badge: "Enterprise Full-Stack",
+      summary:
+        "Employee performance appraisal platform with role-wise RBAC, PostgreSQL + Prisma ORM, and Redis caching.",
+      description:
+        "Developed a full-stack employee performance management application using React.js, Node.js, and Express.js with role-wise permissions (RBAC). Powered by PostgreSQL with Prisma ORM as the main relational database and Redis for fast temporary data storage.",
+      skills: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Redis"],
+      highlights: [
+        "Implemented role-wise permissions (RBAC) across review workflows",
+        "Modeled relational appraisal records with PostgreSQL and Prisma ORM",
+        "Integrated Redis for fast temporary data caching and smooth responses",
+      ],
+      metrics: [
+        { bold: "RBAC", text: "Role-Wise Review Permissions" },
+        { bold: "Postgres + Redis", text: "Prisma ORM & Fast Cache" },
+      ],
+      liveUrl: "https://github.com/gopalgohil",
+      repoUrl: "https://github.com/gopalgohil",
     },
   ] as ProjectItem[],
 };

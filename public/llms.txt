@@ -11,7 +11,7 @@
 - Instagram: https://www.instagram.com/__gopal12/
 
 ## Core Skills
-React.js, Next.js, React Native, NativeWind, Node.js, Express.js, MongoDB, Redis, Docker, TypeScript, JavaScript, Tailwind CSS, PHP, HTML5, CSS3, REST APIs, Git & GitHub.
+React.js, Next.js, React Native, NativeWind, Node.js, Express.js, PostgreSQL, Prisma ORM, MongoDB, Redis, Docker, TypeScript, JavaScript, Tailwind CSS, PHP, HTML5, CSS3, REST APIs, Git & GitHub.
 
 ## Experience
 - Full Stack Developer Intern — Digiflux Technologies Pvt. Ltd. (2026/05 – 2026/09, 6 Months Completed, Vadodara)
@@ -26,3 +26,4 @@ React.js, Next.js, React Native, NativeWind, Node.js, Express.js, MongoDB, Redis
 - Cravingza (Full-Stack Food Ordering Platform): https://cravingza.vercel.app/
 - Retro-Flow (Project & Sprint Management App): https://retro.digiflux.click/login | Repo: https://github.com/gopalgohil/RetroFlow
 - SpendWise (Full-Stack Expense Tracker): https://expense-tracker-omega-one-84.vercel.app/dashboard | Repo: https://github.com/gopalgohil/Expense_Tracker
+- Performance Appraisal (Employee Performance Management): React.js, Node.js, Express.js, PostgreSQL, Prisma ORM, Redis, RBAC | Repo: https://github.com/gopalgohil
